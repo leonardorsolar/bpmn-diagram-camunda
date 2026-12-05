@@ -1,0 +1,7 @@
+services:
+  camunda:
+    build: ./camunda
+    image: camunda-run:7.24
+    container_name: camunda
+    ports:
+      - "${CAMUNDA_PORT:-8081}:8080"
